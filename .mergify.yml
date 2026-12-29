@@ -1,6 +1,6 @@
 queue_rules:
   - name: default
-    queue_conditions: []
+    queue_conditions: ["label = go"]
 merge_queue:
   max_parallel_checks: 1
 commands_restrictions:

@@ -1,12 +1,5 @@
 queue_rules:
   - name: default
-    queue_conditions: ["label = go"]
+    queue_conditions: []
 merge_queue:
   max_parallel_checks: 1
-commands_restrictions:
-  queue:
-    conditions:
-      - sender-permission >= admin
-  dequeue:
-    conditions:
-      - sender-permission >= admin

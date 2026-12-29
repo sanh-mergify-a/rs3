@@ -3,3 +3,7 @@ queue_rules:
     queue_conditions: []
 merge_queue:
   max_parallel_checks: 1
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = sanhacks1

@@ -1,4 +1,5 @@
 queue_rules:
   - name: default
     merge_method: merge
-    queue_conditions: []
+    queue_conditions:
+      - label = go

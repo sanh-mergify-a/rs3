@@ -6,4 +6,7 @@ merge_queue:
 commands_restrictions:
   queue:
     conditions:
-      - sender = sanhacks1
+      - sender-permission >= admin
+  dequeue:
+    conditions:
+      - sender-permission >= admin

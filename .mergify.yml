@@ -6,4 +6,4 @@ merge_queue:
 commands_restrictions:
   queue:
     conditions:
-      - "sender = @sanh-mergify-a/hush-security"
+      - sender = sanhacks1
